@@ -1,0 +1,58 @@
+{
+  "id": "starter-rpg-scene",
+  "name": "Scene",
+  "fields": [
+    {
+      "id": "lead-chafacter",
+      "label": "Lead Character",
+      "type": "text"
+    },
+    {
+      "id": "primary-motivation",
+      "label": "Primary Motivation",
+      "type": "text"
+    },
+    {
+      "id": "scene-goal",
+      "label": "Scene Goal",
+      "type": "text"
+    },
+    {
+      "id": "antagonists",
+      "label": "Antagonists",
+      "type": "textarea"
+    },
+    {
+      "id": "resolution",
+      "label": "Resolution",
+      "type": "textarea"
+    }
+  ],
+  "icon": "⋈",
+  "color": "#6e55df",
+  "semanticRole": "scene",
+  "aiGuidance": "",
+  "vtt": {
+    "export": true,
+    "role": "auto"
+  },
+  "printBehavior": {},
+  "layout": {
+    "enabled": false,
+    "fieldIds": [
+      "lead-chafacter"
+    ],
+    "fieldModes": {
+      "lead-chafacter": "compact",
+      "primary-motivation": "compact",
+      "scene-goal": "compact",
+      "antagonists": "full",
+      "resolution": "full"
+    },
+    "showPrimaryImage": true,
+    "imageSide": "left",
+    "imageWidth": 32,
+    "background": "transparent",
+    "backgroundColor": "#ffffff"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "starter-rpg-quest",
+  "name": "Quest",
+  "fields": [
+    {
+      "id": "quest-hook",
+      "label": "Quest Hook",
+      "type": "textarea"
+    },
+    {
+      "id": "gm-summary",
+      "label": "GM Summary",
+      "type": "textarea"
+    },
+    {
+      "id": "quest-starting-point",
+      "label": "Quest Starting Point",
+      "type": "text"
+    },
+    {
+      "id": "the-truth",
+      "label": "Truth (what is going on)",
+      "type": "textarea"
+    },
+    {
+      "id": "the-groups-choice",
+      "label": "The Group's Choice",
+      "type": "textarea"
+    },
+    {
+      "id": "involved-npcs",
+      "label": "Involved NPCs",
+      "type": "text"
+    },
+    {
+      "id": "reward",
+      "label": "Reward",
+      "type": "text"
+    }
+  ],
+  "color": "#b536cc",
+  "semanticRole": "event",
+  "aiGuidance": "",
+  "vtt": {
+    "export": true,
+    "role": "auto"
+  },
+  "printBehavior": {},
+  "layout": {
+    "enabled": false,
+    "fieldIds": [
+      "the-truth",
+      "the-groups-choice",
+      "gm-summary"
+    ],
+    "fieldModes": {
+      "quest-hook": "full",
+      "gm-summary": "full",
+      "quest-starting-point": "compact",
+      "the-truth": "full",
+      "the-groups-choice": "full",
+      "involved-npcs": "compact",
+      "reward": "compact"
+    },
+    "showPrimaryImage": true,
+    "imageSide": "left",
+    "imageWidth": 32,
+    "background": "transparent",
+    "backgroundColor": "#ffffff"
+  },
+  "icon": "svg:shield"
+}

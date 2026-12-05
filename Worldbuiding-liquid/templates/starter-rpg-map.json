@@ -1,0 +1,28 @@
+{
+  "id": "starter-rpg-map",
+  "name": "Map / Location",
+  "semanticRole": "location",
+  "fields": [
+    {
+      "id": "location",
+      "label": "Location",
+      "type": "text"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "type": "textarea"
+    },
+    {
+      "id": "points-of-interest",
+      "label": "Points of Interest",
+      "type": "textarea"
+    }
+  ],
+  "icon": "svg:pin",
+  "color": "#39ac79",
+  "vtt": {
+    "export": false,
+    "role": "auto"
+  }
+}

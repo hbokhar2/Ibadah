@@ -1,0 +1,55 @@
+{
+  "id": "starter-rpg-hook",
+  "name": "Adventure Hook",
+  "fields": [
+    {
+      "id": "reason-or-need",
+      "label": "Reason or Need",
+      "type": "textarea"
+    },
+    {
+      "id": "primary-characters",
+      "label": "Primary Characters",
+      "type": "textarea"
+    },
+    {
+      "id": "risk",
+      "label": "Risk",
+      "type": "text"
+    },
+    {
+      "id": "potential-reward",
+      "label": "Potential Reward",
+      "type": "text"
+    }
+  ],
+  "icon": "svg:bolt",
+  "color": "#f02850",
+  "semanticRole": "event",
+  "aiGuidance": "",
+  "vtt": {
+    "export": true,
+    "role": "auto"
+  },
+  "printBehavior": {},
+  "layout": {
+    "enabled": false,
+    "fieldIds": [
+      "reason-or-need",
+      "primary-characters",
+      "risk",
+      "potential-reward"
+    ],
+    "fieldModes": {
+      "reason-or-need": "full",
+      "primary-characters": "full",
+      "risk": "compact",
+      "potential-reward": "compact"
+    },
+    "showPrimaryImage": true,
+    "imageSide": "left",
+    "imageWidth": 32,
+    "background": "transparent",
+    "backgroundColor": "#ffffff"
+  }
+}

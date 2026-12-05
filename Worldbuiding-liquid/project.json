@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "name": "Ibadah1",
+  "type": "Project",
+  "createdAt": "2026-12-05T17:10:43.349Z",
+  "description": "A flexible Liquid World Builder project.",
+  "starter": {
+    "id": "rpg",
+    "version": 2,
+    "populated": true,
+    "appearance": {
+      "art": "rpg"
+    },
+    "initialView": "write",
+    "publicationProfile": "standard"
+  }
+}

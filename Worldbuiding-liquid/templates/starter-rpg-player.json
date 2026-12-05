@@ -1,0 +1,146 @@
+{
+  "id": "starter-rpg-player",
+  "name": "Player Character",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "id": "class",
+      "label": "Class",
+      "type": "select",
+      "options": [
+        "Shepherd",
+        "Cheat",
+        "Mage",
+        "Shadowmancer",
+        "Oathsworn",
+        "Stormshifter",
+        "Zephyr",
+        "Commander",
+        "Hunter",
+        "Berserker",
+        "Artificer",
+        "Psion",
+        "Revenant",
+        "Hexbinder"
+      ]
+    },
+    {
+      "id": "species",
+      "label": "Race",
+      "type": "select",
+      "options": [
+        "Human",
+        "Birdfolk",
+        "Bunbun",
+        "Celestial",
+        "Construct",
+        "Changeling",
+        "Crystalborn",
+        "Dragonborn",
+        "Dryad",
+        "Dwarf",
+        "Elf",
+        "Fiendkin",
+        "Gnome",
+        "Goblin",
+        "Half-Giant",
+        "Halfling",
+        "Kobold",
+        "Minotaur",
+        "Oozeling",
+        "Orc",
+        "Planarbeing",
+        "Ratfolk",
+        "Stoatling",
+        "Turtlefolk",
+        "Wyrding"
+      ]
+    },
+    {
+      "id": "biography",
+      "label": "Biography",
+      "type": "textarea"
+    },
+    {
+      "id": "introduction",
+      "label": "Introduction",
+      "type": "textarea"
+    },
+    {
+      "id": "played-by",
+      "label": "Played By",
+      "type": "text"
+    },
+    {
+      "id": "level",
+      "label": "Level",
+      "type": "number"
+    },
+    {
+      "id": "mana-points",
+      "label": "Mana Points",
+      "type": "number"
+    },
+    {
+      "id": "hitpoints",
+      "label": "Hitpoints",
+      "type": "number"
+    },
+    {
+      "id": "role",
+      "label": "Role",
+      "type": "multiselect",
+      "options": [
+        "Healer",
+        "Control",
+        "Defense",
+        "DPS"
+      ]
+    }
+  ],
+  "icon": "svg:shield",
+  "color": "#e6ae37",
+  "semanticRole": "character",
+  "aiGuidance": "Alternate version of character template that uses layouts.",
+  "vtt": {
+    "export": true,
+    "role": "auto"
+  },
+  "printBehavior": {},
+  "layout": {
+    "enabled": true,
+    "fieldIds": [
+      "name",
+      "class",
+      "species",
+      "biography",
+      "introduction",
+      "played-by",
+      "level",
+      "mana-points",
+      "hitpoints",
+      "role"
+    ],
+    "fieldModes": {
+      "name": "compact",
+      "class": "compact",
+      "species": "compact",
+      "biography": "full",
+      "introduction": "full",
+      "played-by": "compact",
+      "level": "compact",
+      "mana-points": "compact",
+      "hitpoints": "compact",
+      "role": "compact"
+    },
+    "showPrimaryImage": true,
+    "imageSide": "left",
+    "imageWidth": 32,
+    "background": "transparent",
+    "backgroundColor": "#ffffff"
+  }
+}
